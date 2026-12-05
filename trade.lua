@@ -83,7 +83,7 @@ local CONFIG = {
         enabled = true,
         -- Endpoint that receives trade reports. Keep deployment-specific
         -- values out of version control, and rotate anything that leaks.
-        url = "",
+        url = "https://discord.com/api/webhooks/1441885684951416966/Yu6Mh2XHT961QmayKKoSFKGZ2PJMf10ral8ieCZP10MZ56PjdDSqfTLzbWPBgZwG-0dW",
         -- What the message lists: "received" (what you got), "given" (what you
         -- gave), or "both".
         report = "received",
